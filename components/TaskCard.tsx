@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { Task } from '../types';
@@ -35,13 +34,13 @@ export default function TaskCard({ item, onToggle, onDelete }: Props) {
 const styles = StyleSheet.create({
   card: {
     flexDirection: 'row',
-    backgroundColor: 'rgba(255, 255, 255, 0.9)', 
+    backgroundColor: 'rgba(255, 228, 225, 0.9)', // light pink card
     borderRadius: 18,
     marginBottom: 12,
     elevation: 3,
-    shadowColor: '#000',
+    shadowColor: '#FF69B4', // hot pink shadow
     shadowOffset: { width: 0, height: 2 },
-    shadowOpacity: 0.1,
+    shadowOpacity: 0.2,
     shadowRadius: 4,
   },
   content: {
@@ -55,14 +54,14 @@ const styles = StyleSheet.create({
     height: 26, 
     borderRadius: 8, 
     borderWidth: 2, 
-    borderColor: '#4E73DF',
+    borderColor: '#FF69B4', // hot pink border
     marginRight: 15, 
     justifyContent: 'center', 
     alignItems: 'center' 
   },
   checked: { 
-    backgroundColor: '#1cc88a', 
-    borderColor: '#1cc88a' 
+    backgroundColor: '#FF1493', // deep pink when checked
+    borderColor: '#FF1493' 
   },
   checkMark: { 
     color: '#FFF', 
@@ -72,11 +71,11 @@ const styles = StyleSheet.create({
   text: { 
     fontSize: 16, 
     fontWeight: '600', 
-    color: '#2E384D' 
+    color: '#880E4F' // dark pink text
   },
   done: { 
     textDecorationLine: 'line-through', 
-    color: '#B0B7C3' 
+    color: '#FFB6C1' // lighter pink for completed tasks
   },
   deleteBox: { 
     paddingHorizontal: 20, 
@@ -84,7 +83,7 @@ const styles = StyleSheet.create({
     alignItems: 'center'
   },
   deleteText: { 
-    color: '#E74A3B', 
+    color: '#FF1493', // bright pink delete button
     fontSize: 18, 
     fontWeight: 'bold' 
   },

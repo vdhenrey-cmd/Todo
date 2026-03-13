@@ -19,7 +19,7 @@ export default function TaskForm({ onAdd }: Props) {
       <TextInput
         style={styles.input}
         placeholder="Add a new task..."
-        placeholderTextColor="#999"
+        placeholderTextColor="#FFB6C1"
         value={text}
         onChangeText={setText}
       />
@@ -38,18 +38,18 @@ const styles = StyleSheet.create({
   },
   input: {
     flex: 1,
-    backgroundColor: '#FFF',
+    backgroundColor: '#FFE4E1', // light pink
     borderRadius: 15,
     padding: 15,
     fontSize: 16,
     elevation: 5,
-    shadowColor: '#000',
+    shadowColor: '#FF69B4', // hot pink shadow
     shadowOffset: { width: 0, height: 2 },
-    shadowOpacity: 0.1,
+    shadowOpacity: 0.2,
     shadowRadius: 4,
   },
   button: {
-    backgroundColor: '#007bff',
+    backgroundColor: '#FF69B4', // hot pink button
     borderRadius: 15,
     marginLeft: 12,
     justifyContent: 'center',

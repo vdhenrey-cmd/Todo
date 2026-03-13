@@ -55,7 +55,7 @@ export default function App() {
         style={styles.backgroundImage}
         resizeMode="cover" 
       >
-        <View style={styles.blueHeader} />
+        <View style={styles.pinkHeader} />
 
         <View style={styles.contentWrapper}>
           <View style={styles.headerTextSection}>
@@ -95,12 +95,12 @@ const styles = StyleSheet.create({
     width: width,
     height: height,
   },
-  blueHeader: {
+  pinkHeader: {
     position: 'absolute',
     top: 0,
     width: width,
     height: height * 0.4, 
-    
+    backgroundColor: '#8B008B', // dark pink / purple
     borderBottomLeftRadius: 50,
     borderBottomRightRadius: 50,
   },
